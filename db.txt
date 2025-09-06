@@ -1372,12 +1372,12 @@ country OM: DFS-ETSI
 
 # Source:
 # http://www.asep.gob.pa/images/telecomunicaciones/Anexos/PNAF-dic2015.pdf
-country PA: DFS-FCC
+country PA:
 	(2400 - 2483.5 @ 40), (36)
-	(5150 - 5250 @ 80), (36), AUTO-BW
-	(5250 - 5350 @ 80), (30), AUTO-BW
-	(5470 - 5725 @ 160), (30)
-	(5725 - 5850 @ 80), (36)
+	(5150 - 5250 @ 160), (36)
+	(5250 - 5350 @ 160), (36)
+	(5470 - 5725 @ 160), (36)
+	(5725 - 5850 @ 160), (36)
 	(57000 - 64000 @ 2160), (43)
 
 country PE: DFS-FCC
